@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- Header and Navbar -->
+  <header class="flex items-center justify-between px-6 py-4 border-b">
+    <div class="text-2xl font-bold text-purple-700">rendezvous</div>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="#" class="text-[#432361] hover:text-gray-600 font-semibold">Discover</a>
+      <a href="#" class="text-[#432361] hover:text-gray-600 font-semibold">About us</a>
+      <a href="#" class="text-[#432361] hover:text-gray-600 font-semibold">FAQs</a>
+      <a href="#" class="text-[#432361] hover:text-gray-600 font-semibold">Contact us</a>
+    </nav>
+    <div class="space-x-4">
+      <button class="text-[#432361] font-semibold hover:text-gray-600">Log in</button>
+      <button class="bg-purple-700 text-white px-4 py-2 rounded-lg hover:bg-purple-800">Sign up</button>
+    </div>
+  </header>
+
+  <!-- Product Image -->
+  <section class="max-w-6xl mx-auto px-6 mt-6">
+    <div class="bg-[#C97A63] min-h-screen rounded-lg flex items-center justify-center p-6">
+    <div id="product-container" class="bg-white rounded-lg shadow-lg p-6 max-w-lg w-full text-center">
+      <p class="text-gray-500">Loading product...</p>
+    </div>
+  </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-8">
+
+    <!-- Left Column: Event Info -->
+    <div id="main-container" class="md:col-span-2 space-y-6">
+    </div>
+
+    <!-- Right Column: Map + Contact -->
+    <aside class="space-y-6">
+      <!-- Contact Organizers -->
+      <div>
+        <h3 class="font-semibold mb-2">Contact Seller</h3>
+        <div class="flex gap-4 text-purple-700 text-xl">
+          <a href="#"><i class="fa-solid fa-envelope"></i><img src="images/🦆 icon _circle email_.svg" alt="email"></a>
+          <a href="#"><i class="fa-solid fa-phone"></i><img src="images/Twitter.png" alt="twitter"></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i><img src="images/Vector.svg" alt="intagram"></a>
+        </div>
+      </div>
+
+      <!-- Map Image -->
+      <div class="py-16">
+        <h3 class="font-semibold mb-2">Directions</h3>
+        <img src="images/map.png" alt="Map" class="w-full rounded-lg shadow">
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer --> 
+  <footer class="bg-purple-800 text-white py-12">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      <!-- Brand name -->
+      <div>
+        <h2 class="text-xl font-bold mb-2">rendezvous</h2>
+        <p class="text-sm text-gray-200 leading-relaxed">
+          Your Personal Event Sherpa: Curating <br>
+          Awesome, One Click at a Time.
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Feature</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Events discovery</a></li>
+          <li><a href="#" class="hover:underline">Ticketing</a></li>
+        </ul>
+      </div>
+
+      <!-- Company f resp. remove pl -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Company</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">About us</a></li>
+          <li><a href="#" class="hover:underline">FAQs</a></li>
+          <li><a href="#" class="hover:underline">Careers</a></li>
+          <li><a href="#" class="hover:underline">Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact us -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Contact us</h3>
+        <ul class="space-y-2 text-sm">
+          <li>info@events.com</li>
+          <li>+234 701 345 6789</li>
+          <li>
+            Race Course, 8/9 Marina, Onikan, Lagos, <br>
+            4aa Force Rd, Lagos Island 102273, Lagos
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script type="module" src="./event.js"></script>
+</body>
+
+</html>
